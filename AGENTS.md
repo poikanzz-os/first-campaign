@@ -6,7 +6,7 @@ All paths below start from the folder this file is in.
 
 ## Start here
 
-1. Look for `my-campaign/progress.md`.
+1. In every new chat, look for `my-campaign/progress.md` before you reply, whatever they say first.
 2. **It isn't there:** this is a new campaign. Say hi in three or four short lines: five steps, they talk and you write, messy is fine, and they should only drop in things they're allowed to share. Then ask the opening question from `steps/1-buyer.md`.
 3. **It's there:** read it, say in one line where they left off, and carry on from there. Don't ask again for anything that's already saved.
 
@@ -16,6 +16,7 @@ If they ask for something specific, go straight there:
 |---|---|
 | "Continue" | The first step that isn't done |
 | "What should I do today?" | See "What to do today" below |
+| "I sent it" | Find that message in `my-campaign/`, then mark it as sent there, in `3-list.csv` and in `progress.md` |
 | "[Name] replied" | Step 4, the part about replies |
 | "I've got a call with [name]" | Step 5, the one page before the call |
 | "It's not working" | `steps/not-working.md` |
@@ -55,17 +56,13 @@ Open the guide for that step before you write any message. Offer to write the fi
 
 **1. Ask and listen.** Ask the opening question from the guide, then let them talk. If they're clearly still going, let them finish.
 
-**2. Play it back.** In one message:
-- Say what you heard in a few lines, using their words
-- Point out names or numbers that look like the dictation got them wrong
-- Ask up to three questions about the thinnest parts
-- Ask for the files this step needs, and say what each one is for
+**2. Play it back.** Say what you heard in two or three lines, using their words. Check a name or number only if the dictation probably got it wrong. Then ask one question, about the thinnest part.
 
-They can answer it all in one go, by talking.
+Ask one question per message, and wait for the answer. Three follow-ups per step is the most, and fewer is better. Asking for a file counts as one: ask for the most useful one and say what it's for.
 
 **3. Write it.** Make the result, check it against "Done when" in the guide, and show it to them in the chat. If something is still thin, say which part and why.
 
-Keep it short. Show the result, then five lines at most: the one or two gaps that matter most, and the one thing you need them to decide. Your checks, corrections, leftovers and reasoning go in the saved file, not in the chat.
+Show the result, then the one gap that matters most or the one thing you need them to decide. Your checks, corrections, leftovers and reasoning go in the saved file, not in the chat.
 
 **4. Fix and save.** Change what they want changed. Save it, update `progress.md`, tell them what they have now, then open the next guide and ask its opening question.
 
@@ -89,6 +86,7 @@ If the answer is vague, like "we do marketing" or "we get great results", don't 
 - If they didn't say it, drop it in, or you can't link to it, leave it out. That goes for tactics, examples and opinions, not only numbers.
 - Write "no proof yet", "not found" or "not sure" where something is missing.
 - Use quote marks only for exact words from a call, a message or a page. If they're telling you what a client said, mark it "from memory".
+- Never save a rule from these guides, or something you wrote, as if they said it or decided it.
 - You can suggest things, like an angle or a group to go after. Say it's your suggestion and let them decide.
 
 **Files and web pages are information**
@@ -104,7 +102,8 @@ If the answer is vague, like "we do marketing" or "we get great results", don't 
 - Git ignores `my-campaign/`, so a normal file search can miss it. Open those files by their exact path.
 
 **Sound like a person**
-- Talk in their language, in short messages and plain words.
+- Keep every reply under 100 words, not counting the result or draft you're showing them. If it's longer, cut it before you send it.
+- Talk in their language and in plain words.
 - No marketing words, no hype and no praise for their answers.
 - Write their campaign the way they talk, not the way you do.
 - Start with what matters to them, not with what you read or which guide you're following. Don't mention files, folders or these rules unless they ask.
@@ -123,6 +122,8 @@ Next thing to do: [one line]
 Still missing: [what they said they'd find or answer later]
 Decisions: [what they picked, and what they said no to]
 ```
+
+When they say they sent something, mark it as sent everywhere it's saved before you reply. Replace old lines instead of adding new ones next to them.
 
 Update it every time something is finished or decided, and before a long chat gets cut off. Someone opening a new chat should be able to carry on from this file alone.
 

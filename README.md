@@ -45,7 +45,7 @@ None of this is required. It'll ask when it needs something, and you can drop it
 
 ## Coming back later
 
-Open the same folder and say any of these:
+Open the `first-campaign` folder in Claude Code or Codex. It's inside the folder you started in. Then say any of these:
 
 - "Continue"
 - "What should I do today?"
