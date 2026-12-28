@@ -1,0 +1,7 @@
+# Your campaign stays on your computer
+my-campaign/*
+!my-campaign/README.md
+
+.DS_Store
+.env
+.env.*
